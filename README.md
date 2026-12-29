@@ -9,4 +9,4 @@ Hi, I'm Przemek, also known as Shimmy. I'm a test automation engineer at Just Ea
 
 I mostly work with Go, TypeScript and Java, plus C# for games.
 
-[LinkedIn](https://www.linkedin.com/in/przemyslawidzczak) · [Twitch](https://www.twitch.tv/ShimmyTheDev) · [YouTube](https://www.youtube.com/@ShimmyTheDev)
+[LinkedIn](https://www.linkedin.com/in/przemyslawidzczak) · [Twitch](https://www.twitch.tv/ShimmyTheDev) · [YouTube](https://www.youtube.com/@ShimmyTheDev) · [Ko-fi](https://ko-fi.com/shimmythedev)
